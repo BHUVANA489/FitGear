@@ -1,130 +1,229 @@
-# FIT GEAR
+# 🏋️ FITGEAR – Sports & Fitness E-Commerce Website
 
-A sports-first React e-commerce storefront built with JavaScript, React Router and regular CSS. Frontend-only demo: all state is stored in the browser with LocalStorage; there is no backend and no real payment processing.
+FITGEAR is a modern, responsive sports and fitness e-commerce website built using React, JavaScript, HTML and CSS. It provides a complete shopping experience for sports products, gym equipment, sportswear and fitness accessories.
 
-## Run locally
-1. Install Node.js 18+.
-2. Open this folder in a terminal.
-3. Run `npm install`.
-4. Run `npm run dev`.
-5. Open the Vite URL shown in the terminal.
+## 🚀 Features
 
-## Demo admin access
-- URL: `/admin-login`
-- Email: `admin@fitgear.demo`
-- Password: `fitgear123`
+### 1. Home Page
+- Modern and responsive landing page.
+- Animated hero banner with multiple campaign slides.
+- Sports category browsing.
+- Featured and trending products.
+- Promotional sections and brand highlights.
 
-The admin dashboard route is guarded by a frontend role check. Customer accounts do not see the dashboard link and cannot open `/admin` without the admin demo login.
+### 2. Product Shopping
+- 160 products across 16 categories.
+- Individual product images.
+- Product search functionality.
+- Category and brand filters.
+- Minimum rating and maximum price filters.
+- Product sorting by price, popularity and featured products.
+- Product details with images, sizes, colours and quantity selection.
+- Quick Add to Cart functionality.
 
-## Store features
-- Landing page with scroll-reveal sections and sports-wise category browsing.
-- Shop all products with 30 demo products across fitness, cricket, football, basketball, badminton, tennis, cycling, swimming and outdoor categories.
-- Working navigation from the header, landing-page sports tiles and category browser to filtered product listings.
-- Search across product name, brand and category; category, brand, rating and price filters; featured, price, popularity and newest sorting.
-- Product details with image switching, sizes, colors, quantity, wishlist, add-to-cart and buy-now.
-- Cart quantity controls, remove item, wishlist and browser persistence.
-- Coupon dropdown and manual entry: `FIT20` (20%), `MOVE10` (10%), `GEAR15` (15%).
-- Demo checkout with UPI, card, cash-on-delivery and net-banking choices.
-- Customer login/register validation, profile and sample order history.
-- Contact form with frontend confirmation.
-- Admin-only dashboard with inventory view and order status controls.
+### 3. Product Categories
+- Running Shoes
+- Training Shoes
+- Gym Wear
+- Sports T-Shirts
+- Sports Shorts
+- Fitness Equipment
+- Gym Bags
+- Cricket
+- Football
+- Basketball
+- Badminton
+- Tennis
+- Cycling
+- Swimming
+- Outdoor & Adventure
+- Accessories
 
-## Notes
-- Authentication is simulated and is not secure; it must not be used for real accounts.
-- Payment options are UI simulations. No real transaction is collected.
-- Products and orders are demo data. Product photos are hosted remotely and require internet access.
+### 4. Shopping Cart & Wishlist
+- Add and remove products.
+- Update product quantities.
+- Add products to wishlist.
+- View cart and wishlist items.
+- Persistent browser storage using LocalStorage.
 
+### 5. Gear AI Assistant
+- Interactive fitness and shopping assistant.
+- Guided fitness goal conversations.
+- Sports and fitness product suggestions.
+- Product recommendations based on the available catalogue.
+- Product details, prices and availability.
+- Quick access to product pages and shopping cart.
 
-## Product photography update
+### 6. User Authentication
+- Customer login and registration.
+- Admin login.
+- Customer profile.
+- Order history.
+- Order tracking interface.
 
-The catalogue now uses product-relevant photographic image URLs instead of the previous illustrated cricket SVGs. Product names and descriptions were adjusted where needed so they describe the pictured item. Product photos are hosted by their original third-party retailers/CDNs and therefore require an internet connection; replace them with properly licensed, locally hosted assets before production use. Product detail galleries show one verified image rather than repeating the same image as a fake second angle.
+### 7. Admin Dashboard
+- Admin login and dashboard.
+- View product inventory.
+- Add new products.
+- Update product information through the available admin controls.
+- Remove products.
+- Manage demo order statuses.
+- Storefront and admin catalogue synchronization.
 
+### 8. Checkout
+- Multiple demo payment options:
+  - UPI
+  - Credit/Debit Card
+  - Cash on Delivery
+  - Net Banking
+- Coupon code functionality.
 
-## Latest usability update
-- Sports T-shirts now use four different product image sources instead of repeating the same tee photo.
-- Wider desktop filter sidebar with larger controls and improved spacing.
-- Added a dedicated Order History page at `/orders`, linked from the customer profile.
-- Order tracking timeline: Placed → Confirmed → Packed → Shipped → Out for delivery → Delivered.
-- Customers can advance the demo tracking state with “Simulate next update”; admin can also update statuses in the dashboard. All order updates persist in LocalStorage.
-- Admin sign-in is discoverable via the small Admin Portal link in the footer. Dashboard access remains role-guarded.
+Available coupon codes:
+- FIT20 – 20% Discount
+- MOVE10 – 10% Discount
+- GEAR15 – 15% Discount
 
+### 9. Product Image Management
+- Individual product images.
+- Category-relevant image fallback.
+- Automatic fallback attempts when an original image fails to load.
+- SVG fallback placeholders skipped.
+- Admin-entered image URLs preserved.
 
-## Landing page experience update
+## 🛠️ Technologies Used
 
-The storefront landing page now includes:
-- An animated, responsive hero with a descending/floating shoe visual.
-- Three manually navigable campaign slides (arrows, pagination and keyboard arrows).
-- Subtle pointer parallax on the hero visual.
-- Scroll progress indicator and reduced-motion support.
-- Animated marquee, reveal-on-scroll sections, staggered product reveals and interactive collection cards.
-- A brand-values section and responsive layouts.
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application functionality |
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| Vite | Development server and build tool |
+| React Router | Page navigation |
+| Framer Motion | Animations |
+| Lucide React | Icons |
+| LocalStorage | Browser-side data persistence |
 
-The project remains React + JavaScript + regular CSS. The hero uses remote Unsplash image URLs, so an internet connection is required for those images to load. Store data and checkout remain frontend demo behavior; no backend or real payment processing is included.
+## 📂 Project Structure
 
+```text
+FITGEAR/
+│
+├── public/
+│   └── images/
+│
+├── src/
+│   ├── App.jsx
+│   ├── data.js
+│   ├── main.jsx
+│   ├── styles.css
+│   └── landing.css
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
 
-## Unified sign-in
+## ⚙️ Installation & Setup
 
-Customer and admin access now share the same `/login` page. Choose the Customer or Admin tab. Successful demo admin sign-in opens `/admin` automatically; customer sign-in opens the shop. The legacy `/admin-login` route also opens the same unified sign-in UI.
+### Step 1: Clone the Repository
 
-Demo admin credentials:
-- Email: `admin@fitgear.demo`
-- Password: `fitgear123`
+```bash
+git clone https://github.com/YOUR_USERNAME/FITGEAR.git
+```
 
-This is frontend-only demo authentication. It is for UI demonstration and must not be used to protect real customer data or production admin operations. A production store requires server-side authentication and authorization.
+### Step 2: Navigate to Project Folder
 
+```bash
+cd FITGEAR
+```
 
-Landing page adjustment: removed the oversized floating shoe/product image, its parallax movement, glow, and orbit decorations. The campaign background, animated copy, slider, and scroll experience remain.
+### Step 3: Install Dependencies
 
+```bash
+npm install
+```
 
-## Expanded product catalogue
+### Step 4: Start Development Server
 
-The demo catalogue now contains 81 products across all 16 departments, with at least five items in every category. Product entries include category-specific image URLs, brand, pricing, discount, rating, popularity, stock, description, sizes and colours. The admin inventory merges newly added catalogue IDs into existing browser-saved inventory so older localStorage data does not hide the new products.
+```bash
+npm run dev
+```
 
-The catalogue is frontend demo data; prices, ratings, stock and reviews are illustrative rather than live retailer inventory.
+### Step 5: Open in Browser
 
+Open the localhost URL displayed in your terminal.
 
-## T-shirt variants
-Sports T-shirt products now offer S, M, L, XL and XXL sizes. Each shirt has its own colour options and a distinct product photo for each colour. Selecting a colour updates the product detail image immediately, and the selected colour image is retained in the cart. Five previously reused product photos were also replaced with distinct matching product images.
+Usually:
 
+```text
+http://localhost:5173
+```
 
-## Expanded catalogue update
-- 160 products across 16 categories (10 products in each category).
-- Gym Wear now includes Men's, Women's, and Unisex products with audience and garment-type labels.
-- Gym Wear has 10 individual locally bundled studio product photographs, so those images do not depend on external image hosts.
-- The Gym Wear shop filter includes Men, Women, and Unisex options.
+## 🔐 Demo Admin Login
 
+**Email:**
+```text
+admin@fitgear.demo
+```
 
-## Product detail fixes
-- Product detail routes now scroll to the top and reset the gallery, size, colour, and quantity when a product is opened. This prevents the page from landing at the "You May Also Like" section after navigation.
-- Colour selection updates the main product image and gallery thumbnails for every product. Exact photographed variants are used where supplied; other products receive a colour-specific visual treatment on their own product photo.
-- The selected colour image/treatment is retained in the cart item preview.
+**Password:**
+```text
+fitgear123
+```
 
+Open the login page and select the Admin option.
 
-## Colour accuracy fix
-- Removed whole-image hue rotation from product photos. It was recolouring skin, backgrounds, and other non-product areas.
-- Product detail colour changes now use only exact mapped variant photographs. Gym Wear Women's Studio Set (product 97) has separate Plum and Black images; mapped T-shirt products also use their exact colour image URLs.
-- For a colour without a mapped photograph, the base image remains unchanged rather than showing an inaccurate skin/background colour shift. Add a genuine variant URL in `shirtColorImages` to enable that colour.
+## 📦 Production Build
 
+To generate the production build:
 
-## Gear AI guided offline assistant (no API)
-- Gear AI now opens with the requested fitness-advisor and sports-shopping introduction.
-- Includes guided goal conversations for weight loss, home/gym/outdoor preferences and beginner experience, plus built-in general fitness explanations.
-- Searches the current browser catalogue for real products and filters by category, budget, gender, size, colour and stock where those fields exist. It never fabricates product records, prices, ratings or stock.
-- Recommendation cards show catalogue images, prices, original prices, ratings, available sizes/colours and stock status. Users can select a variant, open the product page or add it to the existing shared cart.
-- Includes quick prompts for fitness, equipment, sports, clothing and shopping; cart/order/coupon demo support; and a friendly out-of-scope response. New Chat resets the conversation.
-- This is an offline scripted/conversation-flow demonstration, **not a real LLM**. It does not understand arbitrary language or typos as reliably as a model-backed assistant; its supported intents and fitness guidance are built into the frontend. No API key, backend server, or API request is required.
-- Run with `npm install` and `npm run dev`; only one terminal is needed.
+```bash
+npm run build
+```
 
-## Shared demo catalogue and admin inventory
-- The Admin Products tab now uses the same catalogue state as the storefront and persists it in this browser's localStorage.
-- Admins can add products (name, brand, category, price, stock, image URL) and remove products. Changes immediately appear in Shop, product recommendations and Gear AI.
-- Exactly five tee products (IDs 3, 10, 38, 39, 40) retain real colour-image variants. Other products do not show a misleading colour selector.
-- Orders, cart, catalogue and admin session are local demo data. They are not shared across devices or customers and are not production authentication, inventory or order management. A real multi-user store needs a database and authenticated server APIs.
+To preview the production build:
 
+```bash
+npm run preview
+```
 
-## Storefront image reliability fix
-- Product photos now attempt the original catalogue/admin image first.
-- If an original image URL fails, the storefront tries relevant real-photo fallbacks based on the product name (cricket, football, apparel, gym equipment, running, etc.).
-- SVG sources are skipped; no SVG illustration is used as a missing-image placeholder.
-- The fallback is shared by product cards, detail galleries, cart/wishlist previews and admin previews through the existing SafeImage component.
-- Admin-entered image URLs and uploaded image data are not overwritten in the catalogue; the fallback is only used in the rendered view when an image cannot load.
+## ⚠️ Project Limitations
+
+- This is a frontend-only demonstration project.
+- No backend or database is connected.
+- Authentication is simulated and is not secure.
+- Product information and orders are demo data.
+- Cart, wishlist and catalogue data are stored in browser LocalStorage.
+- Payment options are demonstrations; no real transactions are processed.
+- Gear AI is a predefined frontend assistant, not a live AI model.
+- Some product images require an internet connection.
+
+## 🔮 Future Enhancements
+
+- Backend integration using Java and Spring Boot.
+- MySQL database integration.
+- Secure authentication and authorization.
+- Real payment gateway integration.
+- Live order tracking.
+- AI-powered shopping assistant.
+- Real-time inventory management.
+
+## 👩‍💻 Project Information
+
+**Project Name:** FITGEAR
+
+**Project Type:** Sports & Fitness E-Commerce Website
+
+**Frontend:** React.js, JavaScript, HTML5, CSS3
+
+**Build Tool:** Vite
+
+**Storage:** LocalStorage
+
+---
+
+⭐ If you like this project, consider giving the repository a star!
+
+**FITGEAR – Gear Up. Train Hard. Perform Better.**
